@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarvis-geo-engine"
+version = "0.1.0"
+description = "Pure, dependency-free spherical geography math and coordinate conversion with a plain CLI."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "sergioman570" }]
+dependencies = []
+
+[project.scripts]
+jarvis-geo = "jarvis_geo_engine.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["jarvis_geo_engine*"]
+
+[tool.setuptools.package-data]
+jarvis_geo_engine = ["py.typed"]
